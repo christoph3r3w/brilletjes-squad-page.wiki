@@ -9,6 +9,6 @@
 
 ### Werkgebieden
 
-* [Projectboard](https://github.com/christoph3r3w/brilletjes-squad-page)
+* [Projectboard](https://github.com/users/christoph3r3w/projects/4)
 * [Figma](https://www.figma.com/file/kGdbSo8TmLGC0P0SBeevcZ/Untitled?type=design&node-id=0%3A1&mode=design&t=x3PFOfWJqKfaKH5C-1)
 * [Pinterest board](https://pin.it/6PkMi0KP3)
